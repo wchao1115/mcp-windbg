@@ -2,7 +2,7 @@
   "servers": {
     "mcp_windbg": {
       "type": "stdio",
-      "command": "${workspaceFolder}/.venv/Scripts/python",
+      "command": "C:/Users/wchao/.conda/envs/vdb/python.exe",
       "args": [
         "-m",
         "mcp_windbg"
